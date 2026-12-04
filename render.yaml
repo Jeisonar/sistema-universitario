@@ -1,0 +1,20 @@
+# Plan gratuito de demostración: el archivo SQLite se reinicia con el servicio.
+# Para datos permanentes, consulta RENDER.md antes de desplegar.
+services:
+  - type: web
+    name: sistema-universitario
+    runtime: node
+    plan: free
+    branch: codex/sistema-universitario
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: COOKIE_SECURE
+        value: "true"
