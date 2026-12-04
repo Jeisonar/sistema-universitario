@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Iniciar frontend y API",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/desarrollo.mjs",
+      "cwd": "${workspaceFolder}",
+      "console": "internalConsole",
+      "autoAttachChildProcesses": false,
+      "skipFiles": ["<node_internals>/**"],
+      "runtimeExecutable": "node",
+      "sourceMaps": false
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+.filtros-usuarios {
+  display: flex;
+  gap: 0.8rem;
+  padding: 0 1.5rem 1.5rem;
+}
+.campo-busqueda {
+  flex: 1;
+  position: relative;
+}
+.campo-busqueda > .icono {
+  position: absolute;
+  left: 0.8rem;
+  top: 0.8rem;
+  color: #9aab8d;
+}
+.campo-busqueda input {
+  width: 100%;
+  padding-left: 2.6rem;
+}
+.filtros-usuarios select {
+  min-width: 10rem;
+}
+.acciones-usuario {
+  display: flex;
+  gap: 0.3rem;
+}
+.paginacion {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.2rem 1.5rem;
+  border-top: 1px solid var(--borde);
+  font-size: 0.875rem;
+  color: #8e9f80;
+}
+.paginacion > div {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+.paginacion .boton {
+  padding: 0.5rem 0.8rem;
+}
+.nota-directorio {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  margin-top: 1.3rem;
+  color: #91a27d;
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+.formulario-usuario {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.1rem;
+}
+.formulario-usuario label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 0;
+}
+.formulario-usuario input,
+.formulario-usuario select,
+.formulario-usuario textarea {
+  width: 100%;
+}
+.formulario-usuario textarea {
+  resize: vertical;
+}
+.campo-completo {
+  grid-column: span 2;
+}
+.ayuda-formulario {
+  color: #99a987;
+  font-size: 0.8rem;
+  margin: 1.2rem 0;
+}
+.aviso-eliminar {
+  background: #fff6f0;
+  padding: 1.2rem;
+  border-radius: 0.6rem;
+  color: #9a6b51;
+  font-size: 0.875rem;
+  line-height: 1.9;
+}
+
+@media (max-width: 1100px) {
+  .filtros-usuarios {
+    flex-wrap: wrap;
+  }
+  .campo-busqueda {
+    flex-basis: 100%;
+  }
+  .filtros-usuarios select {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .filtros-usuarios {
+    padding: 0 1.3rem 1.3rem;
+  }
+  .paginacion {
+    flex-wrap: wrap;
+    padding: 1.2rem;
+  }
+  .formulario-usuario {
+    gap: 0.9rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .formulario-usuario {
+    grid-template-columns: 1fr;
+  }
+  .campo-completo {
+    grid-column: auto;
+  }
+}

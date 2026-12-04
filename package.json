@@ -1,0 +1,23 @@
+{
+  "name": "portal-universitario-react",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "FrontEnd-UISIL",
+    "Backend-UISIL"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node scripts/desarrollo.mjs",
+    "build": "tsc -p FrontEnd-UISIL/tsconfig.app.json && vite build --config FrontEnd-UISIL/vite.config.ts",
+    "start": "node Backend-UISIL/src/server.js",
+    "test": "node --test Backend-UISIL/tests/*.test.js",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  }
+}

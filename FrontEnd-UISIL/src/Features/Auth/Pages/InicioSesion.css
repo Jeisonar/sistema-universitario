@@ -1,0 +1,145 @@
+.login {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+  background: white;
+}
+
+.login-presentacion {
+  display: flex;
+  flex-direction: column;
+  padding: 3rem 3.5rem;
+  background: var(--verde-oscuro);
+  color: white;
+}
+
+.login-historia {
+  margin: auto 0;
+  padding: 4rem 0;
+}
+.login-historia .sobretitulo {
+  color: #b7d494;
+}
+.login-historia h1 {
+  font-size: clamp(3rem, 5.3vw, 5rem);
+  font-weight: 450;
+  line-height: 1.12;
+  letter-spacing: -0.15rem;
+  margin: 1.5rem 0;
+}
+.login-historia em {
+  color: var(--lima);
+  font-style: normal;
+}
+.login-historia > p:last-of-type {
+  color: #b8cec0;
+  line-height: 1.9;
+}
+.login-sello {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-top: 3rem;
+  color: #c6d7b7;
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+.login-sello .icono {
+  width: 2.8rem;
+  height: 2.8rem;
+}
+.login-presentacion > small {
+  color: #a5c0ad;
+}
+.login-acceso {
+  display: grid;
+  place-items: center;
+  padding: 3rem 2rem;
+}
+.login-caja {
+  width: 100%;
+  max-width: 25rem;
+}
+.login-caja h2 {
+  margin: 1rem 0 0.75rem;
+  font-size: 2rem;
+  letter-spacing: -0.06rem;
+}
+.formulario-login {
+  margin-top: 2rem;
+}
+.formulario-login label {
+  display: block;
+  margin-bottom: 0.6rem;
+}
+.formulario-login input {
+  width: 100%;
+  margin-bottom: 1.4rem;
+}
+.campo-contrasena {
+  position: relative;
+}
+.campo-contrasena input {
+  padding-right: 3rem;
+}
+.campo-contrasena button {
+  position: absolute;
+  top: 0.25rem;
+  right: 0.25rem;
+}
+.cuenta-demo {
+  display: flex;
+  gap: 1rem;
+  padding: 1.25rem;
+  margin-top: 2rem;
+  border: 1px solid #e1e8d6;
+  border-radius: 0.75rem;
+  background: #f6f9f0;
+  color: #6a8052;
+}
+.cuenta-demo strong {
+  font-size: 0.875rem;
+}
+.cuenta-demo p {
+  font-size: 0.875rem;
+  line-height: 1.8;
+  margin: 0.5rem 0;
+}
+.cuenta-demo .enlace-boton {
+  text-align: left;
+}
+.login-pie {
+  font-size: 0.8rem;
+  text-align: center;
+  color: var(--texto-suave);
+  margin-top: 2rem;
+}
+
+@media (max-width: 760px) {
+  .login {
+    grid-template-columns: 1fr;
+  }
+  .login-presentacion {
+    padding: 1.5rem;
+  }
+  .login-historia {
+    padding: 2rem 0 0;
+  }
+  .login-historia h1 {
+    font-size: 2.8rem;
+    letter-spacing: -0.08rem;
+  }
+  .login-historia h1 br {
+    display: none;
+  }
+  .login-historia h1 em {
+    display: block;
+  }
+  .login-sello,
+  .login-presentacion > small {
+    display: none;
+  }
+  .login-acceso {
+    padding: 2.5rem 1.5rem;
+  }
+}

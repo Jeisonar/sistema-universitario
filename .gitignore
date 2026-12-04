@@ -1,0 +1,10 @@
+node_modules/
+.vs/
+.runtime/
+FrontEnd-UISIL/dist/
+Backend-UISIL/data/*-wal
+Backend-UISIL/data/*-shm
+Backend-UISIL/data/*.sqlite
+!Backend-UISIL/data/.gitkeep
+*.log
+.env.local
